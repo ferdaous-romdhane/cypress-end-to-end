@@ -1,0 +1,25 @@
+{
+  "name": "cypress-end-to-end",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ferdaous-romdhane/cypress-end-to-end.git"
+  },
+  "keywords": [
+    "ferdaous"
+  ],
+  "author": "ferdaous",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ferdaous-romdhane/cypress-end-to-end/issues"
+  },
+  "homepage": "https://github.com/ferdaous-romdhane/cypress-end-to-end#readme",
+  "description": "",
+  "devDependencies": {
+    "cypress": "^14.5.4"
+  }
+}
